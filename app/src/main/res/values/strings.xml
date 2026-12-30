@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Monochrome</string>
+    <string name="status_on">Monochrome is on</string>
+    <string name="status_off">Monochrome is off</string>
+    <string name="status_setup">One-time setup</string>
+    <string name="turn_on">Turn on</string>
+    <string name="turn_off">Turn off</string>
+    <string name="allow">Open settings</string>
+    <string name="failed">Your phone didn\'t accept the change.</string>
+    <string name="hint_tile">Tip: add the Monochrome tile to Quick Settings to switch from anywhere.</string>
+    <string name="hint_access">Allow Monochrome in the next screen, then come back. It uses this access only to turn the screen gray. Your notifications are not silenced.</string>
+    <string name="hint_adb">This Android version needs one command from a computer with USB debugging on:\n\nadb shell pm grant com.minimal.mono android.permission.WRITE_SECURE_SETTINGS\n\nThen reopen the app.</string>
+</resources>
