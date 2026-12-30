@@ -1,5 +1,6 @@
 package com.minimal.mono;
 
+import android.annotation.SuppressLint;
 import android.app.PendingIntent;
 import android.content.Intent;
 import android.os.Build;
@@ -29,6 +30,8 @@ public class MonoTileService extends TileService {
         tile.updateTile();
     }
 
+    // The Intent overload is only reached below Android 14, where it is the only one.
+    @SuppressLint("StartActivityAndCollapseDeprecated")
     @SuppressWarnings("deprecation")
     private void openApp() {
         Intent intent = new Intent(this, MainActivity.class)
